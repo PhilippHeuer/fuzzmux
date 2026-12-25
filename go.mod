@@ -7,7 +7,7 @@ go 1.27.0
 require (
 	github.com/Nerzal/gocloak/v15 v15.1.0
 	github.com/adrg/xdg v0.5.3
-	github.com/andygrunwald/go-jira v1.17.0
+	github.com/andygrunwald/go-jira v1.17.3
 	github.com/cidverse/cidverseutils/core v0.0.0-20260723200732-9731cafac3c3
 	github.com/cidverse/cidverseutils/zerologconfig v0.1.1
 	github.com/cidverse/go-ptr v0.0.0-20240331160646-489e694bebbf
